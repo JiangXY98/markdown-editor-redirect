@@ -3,7 +3,8 @@
 const assert = require('node:assert/strict');
 const vscode = require('vscode');
 
-const extensionId = 'local-tools.markdown-editor-redirect';
+const { publisher, name } = require('../package.json');
+const extensionId = `${publisher}.${name}`;
 const editorId = 'vscode.markdown.editor';
 const setting = 'markdownEditorRedirect';
 const tabs = vscode.window.tabGroups;

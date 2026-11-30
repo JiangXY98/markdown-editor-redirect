@@ -2,8 +2,8 @@
   "name": "markdown-editor-redirect",
   "displayName": "Markdown Editor Redirect",
   "description": "Redirect newly opened Markdown text tabs to VS Code's built-in Markdown Editor.",
-  "version": "0.1.1",
-  "publisher": "local-tools",
+  "version": "0.1.2",
+  "publisher": "JiangXY98",
   "license": "MIT",
   "repository": {
     "type": "git",

@@ -1,5 +1,9 @@
 # 更新记录
 
+## 0.1.2
+
+- 使用发布者 ID `JiangXY98`，作为首个 VS Code Marketplace 版本。
+
 ## 0.1.1
 
 - 采用 MIT 许可证，并在 VSIX 安装包中附上许可证全文。

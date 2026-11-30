@@ -8,15 +8,9 @@ Automatically opens newly created Markdown text tabs in VS Code’s built-in Mar
 
 需要桌面版 VS Code **1.148.0 或更新的 1.x 版本**，并启用内置的 Markdown Language Features。
 
-1. 打开命令面板（macOS 按 `⌘⇧P`，Windows/Linux 按 `Ctrl+Shift+P`）。
-2. 从 [GitHub 最新发布页](https://github.com/JiangXY98/markdown-editor-redirect/releases/latest) 下载 VSIX。本地开发副本的安装包位于 `dist/`。
-3. 运行 **Extensions: Install from VSIX…**（扩展：从 VSIX 安装），选择 `markdown-editor-redirect-0.1.1.vsix`。如果 VS Code 提示重新加载，按提示操作。
+在 VS Code 扩展面板（macOS 按 `⌘⇧X`，Windows/Linux 按 `Ctrl+Shift+X`）搜索 `JiangXY98.markdown-editor-redirect`，然后选择安装。也可以从 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JiangXY98.markdown-editor-redirect) 打开扩展页面。
 
-也可以在 VSIX 所在目录运行：
-
-```sh
-code --install-extension ./markdown-editor-redirect-0.1.1.vsix
-```
+如果你已经通过早期的 GitHub VSIX 安装了 `local-tools.markdown-editor-redirect`，请先卸载旧扩展，避免两个版本同时处理标签页。安装自行打包的 VSIX 时，在命令面板运行 **Extensions: Install from VSIX…** 并选择该文件。
 
 安装后，从 Agent 对话里重新打开一个尚未打开的 Markdown 文件即可验证。扩展默认开启，沿用现有的编辑器关联设置。
 
