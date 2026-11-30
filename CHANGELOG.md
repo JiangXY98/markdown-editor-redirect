@@ -1,0 +1,8 @@
+# 更新记录
+
+## 0.1.0
+
+- 将新开为 Text Editor 的 `.md` 和 `.markdown` 标签切换到同组的 VS Code 原生 Markdown Editor。
+- 提供单文件文本模式命令和窗口级自动切换开关。
+- 跳过未保存修改、未命名文件、固定标签及 diff/merge 标签。
+- 在 macOS 上的 VS Code 1.148.0 Stable 验证启动、分栏、关闭源标签、显式文本模式和安全跳过行为。

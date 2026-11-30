@@ -1,0 +1,40 @@
+{
+  "name": "markdown-editor-redirect",
+  "displayName": "Markdown Editor Redirect",
+  "description": "Redirect newly opened Markdown text tabs to VS Code's built-in Markdown Editor.",
+  "version": "0.1.0",
+  "publisher": "local-tools",
+  "engines": {
+    "vscode": "^1.148.0"
+  },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    },
+    "virtualWorkspaces": false
+  },
+  "contributes": {
+    "configuration": {
+      "title": "Markdown Editor Redirect",
+      "properties": {
+        "markdownEditorRedirect.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "window",
+          "description": "Redirect newly opened Markdown text tabs to the built-in Markdown Editor."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "markdownEditorRedirect.keepText",
+        "title": "Keep This File in Text Editor",
+        "category": "Markdown Editor Redirect"
+      }
+    ]
+  }
+}
