@@ -46,10 +46,6 @@ npx --yes @vscode/vsce@4.1.1 package --no-dependencies --out dist/
 
 `test/integration.js` 可在 VS Code Extension Development Host 中作为 `--extensionTestsPath` 运行。测试会写入 Markdown 样例，请提供空的临时文件夹作为测试工作区，并为测试窗口使用独立的用户数据与扩展目录。
 
-## 发布到 GitHub
-
-将源码推送到 GitHub 后，从 `main` 创建对应版本的 Release。附上 `dist/` 中的 VSIX，并将 `CHANGELOG.md` 中对应版本的条目用作发布说明。GitHub 会提供该标签对应的源码压缩包。
-
 ## 许可证
 
 本项目采用 [MIT 许可证](LICENSE)。
