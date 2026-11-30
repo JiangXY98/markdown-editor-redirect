@@ -1,0 +1,32 @@
+name: Publish to VS Code Marketplace
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version in package.json (for example, 0.1.2)'
+        type: string
+        required: true
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: marketplace
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - name: Check the requested version
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: |
+          node -e 'if (require("./package.json").version !== process.env.RELEASE_VERSION) { throw new Error("Requested version must match package.json"); }'
+      - name: Publish with Trusted Publishing
+        run: npx --yes @vscode/vsce@4.1.1 publish --oidc --no-dependencies --skip-duplicate
