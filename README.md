@@ -9,13 +9,13 @@ Automatically opens newly created Markdown text tabs in VS Code’s built-in Mar
 需要桌面版 VS Code **1.148.0 或更新的 1.x 版本**，并启用内置的 Markdown Language Features。
 
 1. 打开命令面板（macOS 按 `⌘⇧P`，Windows/Linux 按 `Ctrl+Shift+P`）。
-2. 从发布页下载 VSIX。本地开发副本的安装包位于 `dist/`。
-3. 运行 **Extensions: Install from VSIX…**（扩展：从 VSIX 安装），选择 `markdown-editor-redirect-0.1.0.vsix`。如果 VS Code 提示重新加载，按提示操作。
+2. 从 [GitHub 最新发布页](https://github.com/JiangXY98/markdown-editor-redirect/releases/latest) 下载 VSIX。本地开发副本的安装包位于 `dist/`。
+3. 运行 **Extensions: Install from VSIX…**（扩展：从 VSIX 安装），选择 `markdown-editor-redirect-0.1.1.vsix`。如果 VS Code 提示重新加载，按提示操作。
 
 也可以在 VSIX 所在目录运行：
 
 ```sh
-code --install-extension ./markdown-editor-redirect-0.1.0.vsix
+code --install-extension ./markdown-editor-redirect-0.1.1.vsix
 ```
 
 安装后，从 Agent 对话里重新打开一个尚未打开的 Markdown 文件即可验证。扩展默认开启，沿用现有的编辑器关联设置。
@@ -41,11 +41,15 @@ code --install-extension ./markdown-editor-redirect-0.1.0.vsix
 
 ```sh
 mkdir -p dist
-npx --yes @vscode/vsce@4.1.1 package --no-dependencies --allow-missing-repository --skip-license --out dist/
+npx --yes @vscode/vsce@4.1.1 package --no-dependencies --out dist/
 ```
 
 `test/integration.js` 可在 VS Code Extension Development Host 中作为 `--extensionTestsPath` 运行。测试会写入 Markdown 样例，请提供空的临时文件夹作为测试工作区，并为测试窗口使用独立的用户数据与扩展目录。
 
 ## 发布到 GitHub
 
-将源码推送到 GitHub 后，从 `main` 创建 `v0.1.0` Release。将 `dist/markdown-editor-redirect-0.1.0.vsix` 附到 Release，并使用 `CHANGELOG.md` 中对应版本的条目。GitHub 会为 Release 提供该标签对应的源码压缩包。本地保存的原始 VSIX 和源码压缩包位于 `dist/`。
+将源码推送到 GitHub 后，从 `main` 创建对应版本的 Release。附上 `dist/` 中的 VSIX，并将 `CHANGELOG.md` 中对应版本的条目用作发布说明。GitHub 会提供该标签对应的源码压缩包。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。

@@ -1,5 +1,9 @@
 # 更新记录
 
+## 0.1.1
+
+- 采用 MIT 许可证，并在 VSIX 安装包中附上许可证全文。
+
 ## 0.1.0
 
 - 将新开为 Text Editor 的 `.md` 和 `.markdown` 标签切换到同组的 VS Code 原生 Markdown Editor。
